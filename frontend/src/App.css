@@ -1,0 +1,6 @@
+/* House of Kunj — App-level styles. Most styling lives in index.css + Tailwind. */
+
+.App {
+    background-color: var(--hok-ivory);
+    min-height: 100vh;
+}

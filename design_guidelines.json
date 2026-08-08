@@ -1,0 +1,171 @@
+{
+  "theme_and_archetype": {
+    "theme": "light",
+    "archetype": "1 (Organic & Earthy)",
+    "reasoning": "House of Kunj requires a warm, intentional, and emotional boutique hospitality aesthetic. The organic and earthy archetype perfectly supports the Indian luxury narrative, using golden hour warmth, terracotta accents, and soft linen spaces to create a sense of longing."
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Playfair Display",
+      "weights": ["600", "700"],
+      "usage": "Elegant editorial serif for all H1-H4. Must use tight letter spacing (tracking-tight) for large sizes.",
+      "google_font_url": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+    },
+    "body": {
+      "font_family": "Manrope",
+      "weights": ["300", "400", "500"],
+      "usage": "Modern, clean sans-serif for body text, overlines, and labels. Pairs beautifully with Playfair Display, offering a quiet luxury aesthetic.",
+      "google_font_url": "https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500&display=swap"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-6xl lg:text-7xl",
+      "h2": "text-4xl md:text-5xl lg:text-6xl",
+      "h3": "text-2xl md:text-3xl lg:text-4xl",
+      "h4": "text-xl md:text-2xl",
+      "body": "text-base md:text-lg text-brown-text/90",
+      "overline": "text-xs md:text-sm uppercase tracking-[0.2em] text-terracotta"
+    }
+  },
+  "color_palette": {
+    "css_variables": {
+      "--background": "240 28% 93%", 
+      "--background-hex": "#F5F0E8",
+      "--terracotta": "9 42% 59%",
+      "--terracotta-hex": "#C4736A",
+      "--antique-gold": "48 88% 38%",
+      "--antique-gold-hex": "#B8960C",
+      "--brown-text": "17 29% 12%",
+      "--brown-text-hex": "#2C1810",
+      "--soft-beige": "31 35% 88%",
+      "--soft-beige-hex": "#E9DED2",
+      "--deep-earth": "16 33% 27%",
+      "--deep-earth-hex": "#5C3A2E",
+      "--linen-white": "33 45% 96%",
+      "--linen-white-hex": "#FAF6F1"
+    },
+    "usage": {
+      "background": "Primary body background (warm ivory). Sets the golden-hour canvas.",
+      "text": "Warm brown (#2C1810) for main text readability, never pure black.",
+      "accent": "Terracotta for overlines, subtle link underlines, hover states.",
+      "cta": "Antique gold for primary 'Book a Discovery Call' buttons. Text on CTA is linen white. Add a warm gold glow on hover.",
+      "cards": "Linen white or soft beige for Services, Pricing, and Process cards."
+    }
+  },
+  "spacing_and_layout": {
+    "max_width": "max-w-[1280px] mx-auto",
+    "section_padding": {
+      "desktop": "py-[120px]",
+      "tablet": "py-[80px]",
+      "mobile": "py-[60px]"
+    },
+    "grid_strategy": "Asymmetrical editorial grid (e.g., 5-col / 7-col split). Prioritize negative space. Images should often offset the text vertically.",
+    "border_radius": "Subtle rounding (rounded-sm or rounded-md) to mimic soft architecture. Never pill-shaped or brutally sharp."
+  },
+  "motion_guidelines": {
+    "philosophy": "Slow luxury, cinematic, memory-like.",
+    "curves": "Framer Motion: { duration: 1.2, ease: [0.16, 1, 0.3, 1] } (custom cinematic ease-out).",
+    "text_reveal": "Staggered line-up reveals for H1 and H2. Opacity + subtle y-axis shift.",
+    "image_reveal": "Parallax scrolling with a slow scale-down (from 1.1 to 1) upon entering viewport.",
+    "hover_states": "Minimal. Primary CTA button hover darkens to warm terracotta. Image cards use a slow, smooth zoom (scale 1.05 over 0.8s)."
+  },
+  "css_techniques": {
+    "cinematic_grain": "Create a fixed full-screen pseudo-element div with pointer-events-none, mix-blend-overlay, opacity 40%, and background-image of a noisy SVG filter.",
+    "alpana_motif": "Use the provided generated alpana PNG. Set opacity to 8% (opacity-10 or mix-blend-multiply opacity-5) as a background-image anchored to top-right of hero or bottom-left of footer.",
+    "gold_glow": "box-shadow: 0 0 40px -10px rgba(184, 150, 12, 0.3) for the middle pricing tier."
+  },
+  "sections_and_components": {
+    "navbar": {
+      "layout": "Minimal editorial top nav. Sticky but blends with background.",
+      "elements": "Logo wordmark (Playfair Display, italic optional), smooth scroll anchors, 'Book a Discovery Call' CTA button.",
+      "copy_tone": "Understated."
+    },
+    "hero": {
+      "layout": "Split cinematic layout (min-h-[90vh]). Left: 5 cols (Headline, Subtitle, Dual CTAs). Right: 7 cols (Layered imagery).",
+      "imagery_treatment": "Stack 2-3 images overlapping asymmetrically. Front image scrolls slightly faster (parallax).",
+      "copy_tone": "'Where brands become stories.' — Inviting, poetic."
+    },
+    "services": {
+      "layout": "Bento or staggered 2x2 / 3x2 grid. Cards use soft beige or linen white background.",
+      "elements": "Warm editorial cards (5 services). Minimal icons or just typography-led numbers (e.g., I, II, III).",
+      "copy_tone": "Consultative, sensory."
+    },
+    "process": {
+      "layout": "Minimal numbered editorial timeline.",
+      "elements": "4 steps (01 - 04). Vertical line connector with terracotta accent. High negative space between steps.",
+      "copy_tone": "Methodical yet intuitive."
+    },
+    "work": {
+      "layout": "1-column or staggered 2-column large showcase cards.",
+      "elements": "3 fictional hospitality projects. Large cinematic imagery. On hover, image slowly scales up inside a hidden overflow container.",
+      "copy_tone": "Rich fictional case studies (e.g., 'The Monsoon Retreat', 'Cafe Aranya')."
+    },
+    "pricing": {
+      "layout": "3-tier luxury cards.",
+      "elements": "Essential, Signature, Bespoke. Middle 'Signature' tier physically taller (py-12 vs py-8), features a 'Most Popular' badge, and emits a warm gold glow.",
+      "currency": "Indian Rupees (₹)."
+    },
+    "about": {
+      "layout": "Split layout. Editorial portrait on one side, warm rich text on the other.",
+      "copy_tone": "Human, warm, passionate about hospitality."
+    },
+    "contact": {
+      "layout": "Conversational text block instead of a sterile form.",
+      "elements": "Personal note, WhatsApp direct link button (green or terracotta), Email link.",
+      "copy_tone": "'Let's craft your story over a virtual coffee.'"
+    },
+    "footer": {
+      "layout": "Large typographic footprint. Soft alpana motif texture overlay.",
+      "elements": "Large 'House of Kunj' watermark text. Footer links.",
+      "background": "Deep earth (#5C3A2E) or Linen White. Let's use Deep earth with Linen text for a grounded closing."
+    }
+  },
+  "media": {
+    "images": [
+      {
+        "category": "texture",
+        "role": "alpana_watermark",
+        "url": "https://static.prod-images.emergentagent.com/jobs/e341c9fe-0d59-422e-aa61-2d06fdac2a17/images/2441d95af4c5720f8464ac146b8481cbaf77ca608609c5aa962e47f653a1f3fb.png",
+        "description": "Subtle traditional Indian Alpana geometric motif for section backgrounds."
+      },
+      {
+        "category": "hero",
+        "role": "hero_abstract_resort",
+        "url": "https://static.prod-images.emergentagent.com/jobs/e341c9fe-0d59-422e-aa61-2d06fdac2a17/images/52a6e77bd1aae752f66bea9f3707be29a6bbb827cbde9d03faeaf9c0c5d71707.png",
+        "description": "Cinematic golden hour sunlight on terracotta walls and linen."
+      },
+      {
+        "category": "hero",
+        "role": "infinity_pool",
+        "url": "https://images.unsplash.com/photo-1760681555570-96b2f4f4a56c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzJ8MHwxfHNlYXJjaHwxfHxnb2xkZW4lMjBob3VyJTIwYm91dGlxdWUlMjByZXNvcnR8ZW58MHx8fHwxNzc5NTQ1MTU3fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Infinity pool overlooking forest at sunset for layered hero composition."
+      },
+      {
+        "category": "work",
+        "role": "boutique_resort_project",
+        "url": "https://images.pexels.com/photos/3051551/pexels-photo-3051551.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Beautiful sunset over tropical resort for Portfolio card 1."
+      },
+      {
+        "category": "work",
+        "role": "editorial_cafe_project",
+        "url": "https://images.unsplash.com/photo-1567880905822-56f8e06fe630?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwxfHxlZGl0b3JpYWwlMjBjYWZlJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzc5NTQ1MTU3fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Modern editorial cafe interior for Portfolio card 2."
+      },
+      {
+        "category": "work",
+        "role": "heritage_property_project",
+        "url": "https://images.pexels.com/photos/11709074/pexels-photo-11709074.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Historic terracotta architecture for Portfolio card 3."
+      },
+      {
+        "category": "about",
+        "role": "interior_vibe",
+        "url": "https://images.unsplash.com/photo-1632399593344-7f96512c0c86?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjB0ZXJyYWNvdHRhJTIwYXJjaGl0ZWN0dXJlfGVufDB8fHx8MTc3OTU0NTE1N3ww&ixlib=rb-4.1.0&q=85",
+        "description": "Long hallway with terracotta columns for About section atmosphere."
+      }
+    ]
+  },
+  "testing": {
+    "guideline": "All interactive and key informational elements MUST include a data-testid attribute formatted as kebab-case, role-based. Example: data-testid='hero-book-call-btn'."
+  }
+}
